@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.CanIDrive" parent="android:Theme.Material.NoActionBar">
+        <!-- Dark window background kills the white flash on launch and between
+             Compose navigation transitions. Bars are drawn by edge-to-edge. -->
+        <item name="android:windowBackground">@color/window_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
